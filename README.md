@@ -29,18 +29,6 @@ The game displays whether the player won or ran out of attempts.
 - `while` loops
 - Boolean variables
 - `break`
-
-## How to Run
-
-1. Make sure Python is installed.
-2. Download or clone this repository.
-3. Open the project folder in a terminal.
-4. Run:
-
-```bash
-python number_guessing_game.py
-```
-
 ## Learning Purpose
 
 This project was created to practise Python fundamentals and understand basic programming logic.
